@@ -1,0 +1,4 @@
+{"measured_on": "cluster master, python3 urllib -> HBase REST localhost:8070, 2026-11-26",
+ "hbase_get_strategy_perf": {"n": 300, "p50_ms": 0.52, "p95_ms": 0.7, "p99_ms": 1.62},
+ "hbase_prefix_scan_regime_rows": {"n": 100, "p50_ms": 1.58, "p95_ms": 1.91, "p99_ms": 2.95},
+ "hbase_prefix_scan_one_session_bars": {"n": 50, "p50_ms": 13.11, "p95_ms": 17.29, "p99_ms": 79.11}}

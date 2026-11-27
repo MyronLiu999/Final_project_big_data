@@ -1,0 +1,16 @@
+[project]
+name = "quantedge"
+version = "0.1.0"
+description = "QuantEdge: Lambda-architecture quant strategy research platform (MPCS 53014 final project)"
+requires-python = ">=3.9"
+dependencies = ["pandas>=2.0", "pyarrow>=14", "pyyaml>=6", "requests>=2.28"]
+
+[project.optional-dependencies]
+api = ["fastapi", "uvicorn", "httpx"]
+web = ["streamlit"]
+ibkr = ["ib_async"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

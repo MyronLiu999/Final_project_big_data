@@ -1,0 +1,7 @@
+{"setup": "speed views reset; stream job (checkpoint stream_e2, startingOffsets=latest) started; replay of 2026-11-01..13 MES+MNQ+MGC (8280 bars) at max speed with injected faults; stream app killed with `yarn application -kill` after micro-batch 2, restarted with the same checkpoint",
+ "injected": {"sent": 8693, "duplicates_injected": 413, "out_of_order_injected": 242, "delayed_injected": 80, "delay_bars": 60, "dropped_injected": 0},
+ "micro_batches": "1,2 (before crash) | 3,4,5 (after restart, resumed from checkpointed offsets)",
+ "rows_after_dedup": 8280,
+ "comparison_with_fault_free_baseline": {"bars": {"baseline": 8280, "faulty_run": 8280, "missing": 0, "extra": 0, "ohlcv_differences": 0},
+                                          "trades_after_cutoff": {"baseline": 78, "faulty_run": 78, "missing": 0, "extra": 0, "pnl_or_exit_differences": 0}},
+ "not_exercised": "Watermark drop path: at max replay speed one micro-batch spans ~50 h of event time, so 60-bar delays stayed inside the watermark (droppedByWatermark = 0). A 1x/10x replay is needed to show late-data dropping."}

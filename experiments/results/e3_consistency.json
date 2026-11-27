@@ -1,0 +1,8 @@
+{"setup": "speed layer (cutoff 2026-11-01, replay of 2026-11-01..13) vs full batch b2-20261114 over the same bars, same strategy code",
+ "first_run": {"speed_trades": 78, "batch_trades_entered_after_cutoff": 78, "common": 78, "value_mismatches": 0,
+               "but": "b2 total 4603 != b1 4524 + speed 78: one MGC IBS trade entered 2026-10-28 and exited 2026-11-02 was in neither view (batch drops positions still open at the cutoff; speed only counted entries after the cutoff)"},
+ "fix": "speed layer counts every trade whose EXIT is after the cutoff (streaming/stream_job.py)",
+ "after_fix": {"batch_trades_closing_after_cutoff": 79, "speed_trades": 79, "common": 79, "only_batch": 0, "only_speed": 0, "pnl_mismatches": 0, "r_mismatches": 0},
+ "version_switch": {"before": "b1-20261101 + 79 speed trades", "after": "b2-20261114 + 0 speed trades (all exits <= new cutoff)",
+                    "strategies_compared": 42, "merged_metric_mismatches": 2, "nature": "net profit differs by $0.01 (float rounding of per-trade net_pnl), counts/expectancy/PF identical",
+                    "details": "version_switch_merge_check.json"}}

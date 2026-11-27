@@ -1,0 +1,54 @@
+# Contract specifications. Strategy code must read multipliers/ticks from here, never hard-code them.
+# verified: "official" = checked on cmegroup.com (via search of the official domain, 2026-11-26, see docs/phase0/01_DATA_SOURCES.md)
+#           "unverified" = taken from existing code, MUST be checked on the CME contract-spec page before use.
+# Costs are NOT here: commissions/fees go in configs/costs.yaml (user-supplied, never invented).
+
+instruments:
+  MES:
+    root_symbol: MES
+    exchange: CME
+    asset_class: equity_index_future
+    currency: USD
+    contract_multiplier: 5.0
+    tick_size: 0.25
+    tick_value: 1.25
+    listing_months: "HMUZ"
+    trading_timezone: America/Chicago
+    rth_session: ["08:30", "15:00"]
+    roll_rule: {type: days_before_expiry, days: 8}   # matches existing IB download; to be validated vs volume
+    data_source_symbols: {ibkr: MES, databento_parent: MES.FUT}
+    verified: official
+  MNQ:
+    root_symbol: MNQ
+    exchange: CME
+    asset_class: equity_index_future
+    currency: USD
+    contract_multiplier: 2.0
+    tick_size: 0.25
+    tick_value: 0.50
+    listing_months: "HMUZ"
+    trading_timezone: America/Chicago
+    rth_session: ["08:30", "15:00"]
+    roll_rule: {type: days_before_expiry, days: 8}
+    data_source_symbols: {ibkr: MNQ, databento_parent: MNQ.FUT}
+    verified: official
+  MGC:
+    root_symbol: MGC
+    exchange: COMEX
+    asset_class: metal_future
+    currency: USD
+    contract_multiplier: 10.0
+    tick_size: 0.10
+    tick_value: 1.00
+    listing_months: "GJMQVZ"      # unverified (from existing code)
+    trading_timezone: America/Chicago
+    rth_session: ["07:20", "12:30"]  # existing research choice, not an exchange session
+    roll_rule: {type: days_before_expiry, days: 33}
+    data_source_symbols: {ibkr: MGC, databento_parent: MGC.FUT}
+    verified: official_specs_unverified_cycle
+  ES:
+    {root_symbol: ES, exchange: CME, contract_multiplier: 50.0, tick_size: 0.25, listing_months: "HMUZ", verified: unverified}
+  NQ:
+    {root_symbol: NQ, exchange: CME, contract_multiplier: 20.0, tick_size: 0.25, listing_months: "HMUZ", verified: unverified}
+  GC:
+    {root_symbol: GC, exchange: COMEX, contract_multiplier: 100.0, tick_size: 0.10, verified: official_multiplier_only}

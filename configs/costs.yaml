@@ -1,0 +1,14 @@
+# Transaction cost ASSUMPTIONS (not a quote of any broker's current fees).
+# Source of the default: the value used in the prior research (TraingReviewAgent monitor/instruments.py,
+# "IBKR-like tiered pricing for micro futures"). Verify against your own broker statement and edit here;
+# every backtest records the values it used.
+default:
+  commission_round_trip_usd: 1.24
+  slippage_ticks: 1.0
+per_contract:
+  MES: {commission_round_trip_usd: 1.24, slippage_ticks: 1.0}
+  MNQ: {commission_round_trip_usd: 1.24, slippage_ticks: 1.0}
+  MGC: {commission_round_trip_usd: 1.24, slippage_ticks: 1.0}
+  ES:  {commission_round_trip_usd: 4.50, slippage_ticks: 1.0}
+  NQ:  {commission_round_trip_usd: 4.50, slippage_ticks: 1.0}
+  GC:  {commission_round_trip_usd: 4.50, slippage_ticks: 1.0}

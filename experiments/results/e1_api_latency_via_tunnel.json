@@ -1,0 +1,33 @@
+{
+ "api_health": {
+  "n": 40,
+  "p50_ms": 70.4,
+  "p95_ms": 282.2,
+  "p99_ms": 335.2
+ },
+ "api_strategy_performance_test_split": {
+  "n": 40,
+  "p50_ms": 136.3,
+  "p95_ms": 314.5,
+  "p99_ms": 377.4
+ },
+ "api_strategy_performance_all_merged": {
+  "n": 40,
+  "p50_ms": 190.1,
+  "p95_ms": 231.2,
+  "p99_ms": 265.2
+ },
+ "api_regime": {
+  "n": 40,
+  "p50_ms": 50.4,
+  "p95_ms": 121.3,
+  "p99_ms": 128.3
+ },
+ "api_bars_one_session": {
+  "n": 40,
+  "p50_ms": 200.0,
+  "p95_ms": 255.1,
+  "p99_ms": 263.6
+ },
+ "note": "client -> local FastAPI (127.0.0.1) -> SSH tunnel over the internet -> cluster HBase REST. The first run used 'localhost' and measured a ~2 s Windows IPv6 fallback, not the system."
+}

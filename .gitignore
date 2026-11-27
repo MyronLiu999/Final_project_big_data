@@ -1,0 +1,27 @@
+# secrets
+.env
+*.pem
+*.key
+credentials*.json
+# market data is licensed (IB / Databento / Binance CC BY-NC-SA): never commit raw or derived data files
+data/
+*.parquet
+*.csv
+!tests/fixtures/*.csv
+*.dbn
+*.dbn.zst
+# python / spark / tooling
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+target/
+.idea/
+.vscode/
+.claude/settings.local.json
+dist/
+.venv311/

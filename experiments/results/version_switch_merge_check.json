@@ -1,0 +1,422 @@
+[
+ {
+  "root": "MES",
+  "strategy": "ORB_PLAIN",
+  "before_batch": 417,
+  "before_speed": 9,
+  "before_merged": 426,
+  "after_batch": 426,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "TFO",
+  "before_batch": 140,
+  "before_speed": 5,
+  "before_merged": 145,
+  "after_batch": 145,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "PB",
+  "before_batch": 31,
+  "before_speed": 1,
+  "before_merged": 32,
+  "after_batch": 32,
+  "after_speed": 0,
+  "equal": false
+ },
+ {
+  "root": "MES",
+  "strategy": "TR",
+  "before_batch": 25,
+  "before_speed": 0,
+  "before_merged": 25,
+  "after_batch": 25,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "MTR",
+  "before_batch": 7,
+  "before_speed": 0,
+  "before_merged": 7,
+  "after_batch": 7,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "FF",
+  "before_batch": 42,
+  "before_speed": 1,
+  "before_merged": 43,
+  "after_batch": 43,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "BO",
+  "before_batch": 44,
+  "before_speed": 0,
+  "before_merged": 44,
+  "after_batch": 44,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "WEDGE",
+  "before_batch": 94,
+  "before_speed": 0,
+  "before_merged": 94,
+  "after_batch": 94,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "OR",
+  "before_batch": 9,
+  "before_speed": 0,
+  "before_merged": 9,
+  "after_batch": 9,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "CHAN",
+  "before_batch": 16,
+  "before_speed": 1,
+  "before_merged": 17,
+  "after_batch": 17,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "MAG",
+  "before_batch": 21,
+  "before_speed": 1,
+  "before_merged": 22,
+  "after_batch": 22,
+  "after_speed": 0,
+  "equal": false
+ },
+ {
+  "root": "MES",
+  "strategy": "DT",
+  "before_batch": 548,
+  "before_speed": 8,
+  "before_merged": 556,
+  "after_batch": 556,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "ZONE",
+  "before_batch": 66,
+  "before_speed": 0,
+  "before_merged": 66,
+  "after_batch": 66,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MES",
+  "strategy": "IBS",
+  "before_batch": 50,
+  "before_speed": 1,
+  "before_merged": 51,
+  "after_batch": 51,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "ORB_PLAIN",
+  "before_batch": 427,
+  "before_speed": 9,
+  "before_merged": 436,
+  "after_batch": 436,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "TFO",
+  "before_batch": 199,
+  "before_speed": 4,
+  "before_merged": 203,
+  "after_batch": 203,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "PB",
+  "before_batch": 33,
+  "before_speed": 0,
+  "before_merged": 33,
+  "after_batch": 33,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "TR",
+  "before_batch": 30,
+  "before_speed": 0,
+  "before_merged": 30,
+  "after_batch": 30,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "MTR",
+  "before_batch": 8,
+  "before_speed": 0,
+  "before_merged": 8,
+  "after_batch": 8,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "FF",
+  "before_batch": 65,
+  "before_speed": 0,
+  "before_merged": 65,
+  "after_batch": 65,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "BO",
+  "before_batch": 42,
+  "before_speed": 0,
+  "before_merged": 42,
+  "after_batch": 42,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "WEDGE",
+  "before_batch": 104,
+  "before_speed": 0,
+  "before_merged": 104,
+  "after_batch": 104,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "OR",
+  "before_batch": 17,
+  "before_speed": 0,
+  "before_merged": 17,
+  "after_batch": 17,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "CHAN",
+  "before_batch": 21,
+  "before_speed": 0,
+  "before_merged": 21,
+  "after_batch": 21,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "MAG",
+  "before_batch": 23,
+  "before_speed": 2,
+  "before_merged": 25,
+  "after_batch": 25,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "DT",
+  "before_batch": 534,
+  "before_speed": 7,
+  "before_merged": 541,
+  "after_batch": 541,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "ZONE",
+  "before_batch": 46,
+  "before_speed": 0,
+  "before_merged": 46,
+  "after_batch": 46,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MNQ",
+  "strategy": "IBS",
+  "before_batch": 54,
+  "before_speed": 1,
+  "before_merged": 55,
+  "after_batch": 55,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "ORB_PLAIN",
+  "before_batch": 409,
+  "before_speed": 8,
+  "before_merged": 417,
+  "after_batch": 417,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "TFO",
+  "before_batch": 86,
+  "before_speed": 1,
+  "before_merged": 87,
+  "after_batch": 87,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "PB",
+  "before_batch": 32,
+  "before_speed": 2,
+  "before_merged": 34,
+  "after_batch": 34,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "TR",
+  "before_batch": 18,
+  "before_speed": 0,
+  "before_merged": 18,
+  "after_batch": 18,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "MTR",
+  "before_batch": 5,
+  "before_speed": 0,
+  "before_merged": 5,
+  "after_batch": 5,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "FF",
+  "before_batch": 35,
+  "before_speed": 2,
+  "before_merged": 37,
+  "after_batch": 37,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "BO",
+  "before_batch": 15,
+  "before_speed": 0,
+  "before_merged": 15,
+  "after_batch": 15,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "WEDGE",
+  "before_batch": 115,
+  "before_speed": 4,
+  "before_merged": 119,
+  "after_batch": 119,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "OR",
+  "before_batch": 15,
+  "before_speed": 0,
+  "before_merged": 15,
+  "after_batch": 15,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "CHAN",
+  "before_batch": 24,
+  "before_speed": 0,
+  "before_merged": 24,
+  "after_batch": 24,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "MAG",
+  "before_batch": 37,
+  "before_speed": 0,
+  "before_merged": 37,
+  "after_batch": 37,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "DT",
+  "before_batch": 524,
+  "before_speed": 10,
+  "before_merged": 534,
+  "after_batch": 534,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "ZONE",
+  "before_batch": 57,
+  "before_speed": 0,
+  "before_merged": 57,
+  "after_batch": 57,
+  "after_speed": 0,
+  "equal": true
+ },
+ {
+  "root": "MGC",
+  "strategy": "IBS",
+  "before_batch": 39,
+  "before_speed": 2,
+  "before_merged": 41,
+  "after_batch": 41,
+  "after_speed": 0,
+  "equal": true
+ }
+]

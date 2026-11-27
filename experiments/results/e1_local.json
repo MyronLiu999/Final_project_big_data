@@ -1,0 +1,64 @@
+{
+ "machine": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+ "python": "3.11.14",
+ "cases": [
+  {
+   "case": "S1",
+   "roots": [
+    "MES"
+   ],
+   "start": "2019-10-01",
+   "input_bars": 41969,
+   "trades": 337,
+   "wall_s": 5.46
+  },
+  {
+   "case": "S2",
+   "roots": [
+    "MES"
+   ],
+   "start": "2017-01-01",
+   "input_bars": 222397,
+   "trades": 1692,
+   "wall_s": 31.69
+  },
+  {
+   "case": "S3",
+   "roots": [
+    "MES"
+   ],
+   "start": "2010-01-01",
+   "input_bars": 688754,
+   "trades": 5154,
+   "wall_s": 115.37
+  },
+  {
+   "case": "S4",
+   "roots": [
+    "MES",
+    "MNQ",
+    "MGC"
+   ],
+   "start": "2010-01-01",
+   "input_bars": 2144518,
+   "trades": 15453,
+   "wall_s": 425.81
+  }
+ ],
+ "data": "OANDA CFD 5m proxy (NOT CME futures)",
+ "strategies": [
+  "ORB_PLAIN",
+  "TFO",
+  "PB",
+  "DT"
+ ],
+ "normalize_s": 39.97,
+ "read": {
+  "rows": 688754,
+  "csv_s": 0.878,
+  "parquet_all_columns_s": 0.778,
+  "parquet_2_columns_s": 0.225,
+  "csv_bytes": 37163754,
+  "parquet_bytes": 42989692
+ }
+}
