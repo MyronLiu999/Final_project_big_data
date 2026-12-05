@@ -55,6 +55,14 @@ ssh -i $HOME\.ssh\hadoop_key -N -L 8070:localhost:8070 hadoop@ec2-18-222-123-32.
 ```
 Use `127.0.0.1`, not `localhost`, on Windows (an IPv6 fallback added ~2 s per request in our measurements).
 
+Main web app (React + Vite, `web/`; proxies `/api` to the FastAPI server on :8000):
+```powershell
+cd web ; npm install ; npm run dev                                 # http://localhost:5173
+```
+Pages: Strategy (one strategy's results after costs, running total, when it works), Compare (all strategies on one
+market), Day review (one session with entries/exits), Live (speed-layer state and latest signals). The Streamlit app
+above is kept as the original prototype.
+
 ## 6. Experiments
 | Experiment | Command | Output |
 |---|---|---|

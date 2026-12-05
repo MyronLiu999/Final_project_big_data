@@ -22,6 +22,7 @@ checkpoints/
 target/
 .idea/
 .vscode/
-.claude/settings.local.json
+.claude/
 dist/
 .venv311/
+node_modules/

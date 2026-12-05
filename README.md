@@ -49,7 +49,9 @@ IB futures 5m (CSV, Bronze, sha256 manifest)                              Histor
 | `quantedge/serving/` | HBase REST client (stdlib), table / row-key contract, batch+speed merge |
 | `batch/` | Spark jobs J1 normalize, J2 backtest, J3 serve; Hive DDL |
 | `streaming/` | replay producer (fault injection), Structured Streaming job |
-| `api/`, `frontend/` | FastAPI, Streamlit |
+| `api/` | FastAPI (reads the HBase views, merges batch + speed) |
+| `web/` | main web app: React + Vite + Chart.js (Strategy, Compare, Day review, Live) |
+| `frontend/` | original Streamlit prototype |
 | `experiments/` | E1–E3 scripts and `results/` |
 | `configs/` | contract specs (with verification status), cost assumptions |
 | `tests/` | 14 unit tests (contracts, DST, dedup, DQ, hand-checked ORB PnL, no-look-ahead, mergeable metrics, serving merge) |
